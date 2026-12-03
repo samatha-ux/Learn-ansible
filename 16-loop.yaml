@@ -4,8 +4,8 @@
   tasks:  
    - name: print names
      debug:
-        msg: "hii {{item}}"
+      msg: "hii {{item}}"
      loop: 
-      -sam
-      -vishwa
-      -charan
+     - sam
+     - vishwa
+     - charan
