@@ -4,12 +4,12 @@
   vars:
     course: "AIops with Devsecops on AWS"
     duration_in_hrs: 150
-    is _live_sesstion: true
+    is_live_sesstion: true
     topics:
     - Linux
     - Shell
     - Ansible
-    more details:
+    more_details:
      trainer: siva
     months: 4 
   tasks:
