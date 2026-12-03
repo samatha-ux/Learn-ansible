@@ -1,4 +1,4 @@
- - name: install ng
+ - name: install and start nginx
    hosts: frontend
    become: yes
    tasks:

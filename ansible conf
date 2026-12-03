@@ -1,0 +1,54 @@
+[ ec2-user@ip-172-31-21-14 ~ ]$ ansible --version
+ansible [core 2.14.18]
+  config file = /home/ec2-user/ansible.cfg
+  configured module search path = ['/home/ec2-user/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/lib/python3.9/site-packages/ansible
+  ansible collection location = /home/ec2-user/.ansible/collections:/usr/share/ansible/collections
+  executable location = /usr/bin/ansible
+  python version = 3.9.25 (main, Nov 10 2025, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-11)] (/usr/bin/python3)
+  jinja version = 3.1.2
+  libyaml = True
+
+100.54.110.17 | 172.31.21.14 | t3.micro | null
+[ ec2-user@ip-172-31-21-14 ~ ]$ cat /etc/ansible/ansible.cfg
+# Since Ansible 2.12 (core):
+# To generate an example config file (a "disabled" one with all default settings, commented out):
+#               $ ansible-config init --disabled > ansible.cfg
+100.54.110.17 | 172.31.21.14 | t3.micro | null
+[ ec2-user@ip-172-31-21-14 ~ ]$ ansible-config init --disabled > ansible.cfg
+
+[ ec2-user@ip-172-31-21-14 ~ ]$ cat ansible.cfg100.54.110.17 | 172.31.21.14 | t3.micro | null
+[ ec2-user@ip-172-31-21-14 ~ ]$ mkdir ansible-test
+
+100.54.110.17 | 172.31.21.14 | t3.micro | null
+[ ec2-user@ip-172-31-21-14 ~ ]$ cp ansible.cfg  ansible-test/
+
+100.54.110.17 | 172.31.21.14 | t3.micro | null
+[ ec2-user@ip-172-31-21-14 ~ ]$ ls -l
+total 44
+drwxr-xr-x 3 ec2-user ec2-user  4096 Nov  4 16:02 Learn-ansible
+drwxr-xr-x 2 ec2-user ec2-user    25 Nov  4 16:40 ansible-test
+-rw-r--r-- 1 ec2-user ec2-user 39230 Nov  4 16:37 ansible.cfg
+
+100.54.110.17 | 172.31.21.14 | t3.micro | null
+[ ec2-user@ip-172-31-21-14 ~ ]$ cd ansible-test
+
+100.54.110.17 | 172.31.21.14 | t3.micro | null
+[ ec2-user@ip-172-31-21-14 ~/ansible-test ]$ export ANSIBLE_CONFIG=/home/ec2-user/ansible-test/ansible.cfg
+
+100.54.110.17 | 172.31.21.14 | t3.micro | null
+[ ec2-user@ip-172-31-21-14 ~/ansible-test ]$ cd
+
+100.54.110.17 | 172.31.21.14 | t3.micro | null
+[ ec2-user@ip-172-31-21-14 ~ ]$ ansible --version
+ansible [core 2.14.18]
+  config file = /home/ec2-user/ansible-test/ansible.cfg
+  configured module search path = ['/home/ec2-user/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/lib/python3.9/site-packages/ansible
+  ansible collection location = /home/ec2-user/.ansible/collections:/usr/share/ansible/collections
+  executable location = /usr/bin/ansible
+  python version = 3.9.25 (main, Nov 10 2025, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-11)] (/usr/bin/python3)
+  jinja version = 3.1.2
+  libyaml = True
+
+

@@ -1,4 +1,4 @@
-- name: variable fron inventory
+- name: variable from inventory
   hosts: frontend
   tasks:
   - name: inventory variable

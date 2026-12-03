@@ -20,7 +20,7 @@
  "skills":{
     "OS":"Linux",
     "IDE":"VsCode",
-    "CM":"ansible"
+    "CM":"ansible" 
  }
 
 }
