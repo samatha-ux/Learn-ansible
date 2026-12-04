@@ -1,0 +1,19 @@
+- name: demo on filters
+  hosts: local
+  connection: local
+  vars: 
+    topics: Linux, Shell, Ansible, terraform, python
+    names:
+    - sam
+    - vishwa
+    - charan
+  tasks: 
+    - name: print the name
+      debug: 
+        msg: "Hi, {{ person_name | default( 'vishwa') }}"
+    - name: convert the topics into list
+      debug:
+        msg: "Topics are {{ topics | split(',') }}"
+    - name: conver the names to string
+      debug:
+        msg: "Names are {{ names | join(',') }}"
