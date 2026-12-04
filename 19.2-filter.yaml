@@ -7,6 +7,7 @@
     - sam
     - vishwa
     - charan
+    topic: ANSIBLE
   tasks: 
     - name: print the name
       debug: 
@@ -17,3 +18,6 @@
     - name: conver the names to string
       debug:
         msg: "Names are {{ names | join(',') }}"
+    - name: convert the topic to lower case
+      debug:
+        msg: "Topic is {{ topic | lower }}"
