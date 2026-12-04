@@ -1,9 +1,7 @@
 - name: demo on filters
   hosts: local
-  onnections: local
-  vars: 
-    topics: Linux, Shell, Ansible, terraform, python
-    tasks: 
-      - name: prnt the name
-        debug: 
-         msg: "Hi, {{ person_name | default( 'vishwa') }}"
+  connections: local
+  tasks: 
+   - name: print the name
+     debug:  
+      msg: "Hi, {{ person_name | default( 'vishwa') }}"
