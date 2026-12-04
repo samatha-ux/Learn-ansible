@@ -3,10 +3,10 @@
   connection: local
   vars: 
     topics: Linux, Shell, Ansible, terraform, python
-    tasks: 
-      - name: print the name
-        debug: 
-         msg: "Hi, {{ person_name | default( 'vishwa') }}"
-      - name: convert the topics into list
-        debug:
-         msg: "Topics are {{ topics | split(',') }}"
+  tasks: 
+    - name: print the name
+      debug: 
+        msg: "Hi, {{ person_name | default( 'vishwa') }}"
+    - name: convert the topics into list
+      debug:
+        msg: "Topics are {{ topics | split(',') }}"
