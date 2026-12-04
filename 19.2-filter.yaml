@@ -20,4 +20,4 @@
         msg: "Names are {{ names | join(',') }}"
     - name: convert the topic to lower case
       debug:
-        msg: "Topic is {{ topic | lower }}"
+        msg: "Topic is {{ topic | lower }}" 

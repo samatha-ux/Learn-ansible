@@ -4,4 +4,8 @@
   tasks: 
   - name: check roboshop user exit or not
     command: id roboshop #use when their is no module available for the task
-    
+    register: user_output #to take the output of the command means(id roboshop command execute and set in ti the user_output) and store it in a variable this key word
+    ignore_errors: true #to ignore any errors that occur during the execution of the command
+  - name: print the user output
+    debug:
+      msg: "{{ user_output }}" #to print the output of the command  
