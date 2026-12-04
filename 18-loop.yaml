@@ -1,0 +1,15 @@
+- name: install packags
+  hosta: local
+  connection: local
+  become: yes
+  vars: 
+    packages: 
+    - {'name' : 'nginx' , 'state' : 'present'}
+    - {'name' : 'mysql' , 'state' : 'absent'}
+    - {'name' : 'git' , 'state' : 'present'}
+    tasks:
+      - name: install packages
+        package:
+         name: "{{ name }}"
+         state: "{{ state }}"
+        loop: "{{ packages }}"
