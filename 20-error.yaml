@@ -9,3 +9,8 @@
   - name: print the user output
     debug:
       msg: "{{ user_output }}" #to print the output of the command  
+  - name: create user roboshop
+    user:
+      name: roboshop
+      state: present
+    when: user_output.rc != 0 #to check the return code of the command if it is not equal to 0 then create the user roboshop
