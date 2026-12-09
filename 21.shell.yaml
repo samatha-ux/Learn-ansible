@@ -10,5 +10,15 @@
    - name: print the  output
      debug:
        msg : "{{ec2_user_output }}"
+
+  
+    - name: get the files  
+      command: ls -l > /tmp/ls.txt
+      register: ls_output
+    - name: print the output
+      debug:
+        msg: "{{ ls_output }}"
+
+      
   
    
